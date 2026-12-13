@@ -32,5 +32,5 @@ Structured lab notes, command references, and walkthroughs covering TryHackMe pa
 
 📫 Connect With Me
 
-• LinkedIn: [Add your LinkedIn URL here]
-• Email: [Add your professional email here]
+• LinkedIn: [(https://www.linkedin.com/in/alfredo-san-miguel-6a3829313/)]
+• Email: [ftlvc516@gmail.com]
